@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a7a3da15-8e6a-41f6-8e73-e4fe40214852" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.3303389815796034" />
+      <entry key="MS500" value="2.0965165786061437" />
+      <entry key="S2" value="3.3692073576564527" />
+      <entry key="S5" value="4.8152287724905944" />
+      <entry key="S10" value="6.485698616478174" />
+      <entry key="S30" value="9.360073571167277" />
+      <entry key="S60" value="11.824579549690908" />
+      <entry key="M2" value="16.48164551442852" />
+      <entry key="M5" value="24.529323885205592" />
+      <entry key="M10" value="30.80043419311083" />
+      <entry key="M15" value="34.58130269690319" />
+      <entry key="M30" value="40.96850226246386" />
+      <entry key="H1" value="48.82329681813473" />
+      <entry key="H2" value="60.28613244466587" />
+      <entry key="H4" value="72.56778303907845" />
+      <entry key="D1" value="90.21891923857284" />
+      <entry key="W1" value="94.28532252832684" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.33034189268801895" />
+      <entry key="MS500" value="1.17461573345568" />
+      <entry key="S2" value="2.8912974471247828" />
+      <entry key="S5" value="4.560710076631023" />
+      <entry key="S10" value="6.330345966333115" />
+      <entry key="S30" value="9.295989104855627" />
+      <entry key="S60" value="11.788498885468531" />
+      <entry key="M2" value="16.46058944882645" />
+      <entry key="M5" value="24.51920949660719" />
+      <entry key="M10" value="30.79476446401094" />
+      <entry key="M15" value="34.577228341394466" />
+      <entry key="M30" value="40.96617083834734" />
+      <entry key="H1" value="48.8219816226847" />
+      <entry key="H2" value="60.285402624932466" />
+      <entry key="H4" value="72.56738711434437" />
+      <entry key="D1" value="90.21884657739794" />
+      <entry key="W1" value="94.28531193753639" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LDFEkt8pKsZYeHSxFAVrRT80I6" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.Bizonte.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Constantes.executor&quot;: &quot;Run&quot;,
+    &quot;Python.MiniJuegos.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Josea/Desktop/BISONTE&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyWorkspaceStructureConfigurable&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Josea\Desktop\BISONTE" />
+      <recent name="C:\Users\diego\OneDrive\Escritorio\BISONTE" />
+      <recent name="C:\Users\Josea\Desktop\BISONTE\.venv" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-9e1d95ea72ba-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.329" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a7a3da15-8e6a-41f6-8e73-e4fe40214852" name="Changes" comment="" />
+      <created>1792980623785</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1792980623785</updated>
+      <workItem from="1793045179742" duration="381000" />
+      <workItem from="1793299960570" duration="11898000" />
+      <workItem from="1793576556620" duration="3314000" />
+      <workItem from="1795066845463" duration="136000" />
+      <workItem from="1795461944141" duration="13000" />
+      <workItem from="1795461981109" duration="8000" />
+      <workItem from="1795484627820" duration="482000" />
+      <workItem from="1795485786868" duration="15416000" />
+      <workItem from="1795538168840" duration="4800000" />
+      <workItem from="1795546761323" duration="2179000" />
+      <workItem from="1795553025723" duration="573000" />
+      <workItem from="1795553680250" duration="361000" />
+      <workItem from="1795633626249" duration="198000" />
+      <workItem from="1795807546329" duration="29000" />
+      <workItem from="1795807597345" duration="3974000" />
+      <workItem from="1795814814798" duration="1255000" />
+      <workItem from="1796054935597" duration="8129000" />
+      <workItem from="1796070803851" duration="312000" />
+      <workItem from="1796071135497" duration="131000" />
+      <workItem from="1796664746735" duration="4344000" />
+      <workItem from="1796681311708" duration="220000" />
+      <workItem from="1796692321807" duration="890000" />
+      <workItem from="1796694322332" duration="1383000" />
+      <workItem from="1796697553011" duration="7276000" />
+      <workItem from="1796781509853" duration="3735000" />
+      <workItem from="1796787729890" duration="2839000" />
+      <workItem from="1796830273504" duration="2997000" />
+      <workItem from="1796844265601" duration="5247000" />
+      <workItem from="1797192178022" duration="3990000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/BISONTE$MiniJuegos.coverage" NAME="MiniJuegos Coverage Results" MODIFIED="1796703474998" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/BISONTE$main.coverage" NAME="main Coverage Results" MODIFIED="1797195698460" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/BISONTE$Constantes.coverage" NAME="Constantes Coverage Results" MODIFIED="1795553416569" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/BISONTE$Bizonte.coverage" NAME="Bizonte Coverage Results" MODIFIED="1795498773998" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
